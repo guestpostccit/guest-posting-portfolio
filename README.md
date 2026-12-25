@@ -76,6 +76,8 @@ Looking for guest posting opportunities?
 
 Contact us to receive our latest website inventory, pricing, and publishing details.
 
+Our list: https://docs.google.com/spreadsheets/d/1gGGyGwWyxLOO10iJ6nKDB9v0ehJuntxhWKV9NdyIewY/edit?gid=0#gid=0
+
 **Email:** Hello@guestpost.cc
 
 **Website:** https://guestpost.cc
